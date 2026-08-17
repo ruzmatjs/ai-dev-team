@@ -1,0 +1,18 @@
+# Barcha matn fayllarini Git avtomatik aniqlasin va repo ichida LF saqlasin
+* text=auto eol=lf
+
+# Aniq matn fayllari
+*.ts   text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.env  text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Binar fayllar (diff/normalizatsiya qilinmasin)
+*.png  binary
+*.jpg  binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
